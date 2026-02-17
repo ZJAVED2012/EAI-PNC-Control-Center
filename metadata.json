@@ -1,0 +1,8 @@
+{
+  "name": "EAI-PNC Control Center",
+  "description": "A state-of-the-art real-time monitoring and control dashboard for Embodied AI Physical Network Control systems, featuring agent management, fault detection, and AI-driven network insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
